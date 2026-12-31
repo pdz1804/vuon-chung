@@ -20,14 +20,14 @@
     "build:functions": "esbuild functions/src/index.ts --bundle --platform=node --target=node22 --format=cjs --outfile=functions/lib/index.js --external:firebase-functions --external:firebase-admin"
   },
   "dependencies": {
-    "firebase": "^11.10.0",
+    "firebase": "^13.5.1",
     "three": "^0.170.0"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^9.39.5",
-    "@firebase/rules-unit-testing": "^4.0.1",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@playwright/test": "^1.53.1",
     "@types/three": "^0.170.0",
     "@vitest/coverage-v8": "^3.2.7",
